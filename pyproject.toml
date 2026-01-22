@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloudcheck"
+version = "0.1.0"
+description = "AWS Security Auditor CLI"
+authors = [
+  { name = "Ian Robison" },
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "boto3==1.34.0",
+    "jinja2==3.1.4",
+]
+
+[project.scripts]
+cloudcheck = "cloudcheck.cli:main"
